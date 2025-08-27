@@ -1,0 +1,61 @@
+/*.navbar .dropdown-menu {
+    position: absolute;
+    right: 0;
+    z-index: 1050;
+    top: 100%;
+}
+.navbar .dropdown-menu {
+    margin-top: 0.5rem;
+}*/
+.navbar-brand{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: row;
+}
+.header-item{
+	padding: 5px;
+}
+.menu-icon{
+    color: white;
+}
+.menu-icon:hover{
+    color: white;
+}
+.dropdown-toggle::after{
+    display: none;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+    height: 125px;
+    margin-bottom: 25px;
+}
+.bi-archive-fill{
+    margin-right: 10px;
+}
+#monthSelector{
+    width: 200px;
+}
+.placeholder-text{
+    color: white;
+    border-radius: 15px;
+}
+.bar-container{
+    height: 280px;
+    border: 1px solid grey;
+    border-radius: 10px;
+}
+.orders{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}

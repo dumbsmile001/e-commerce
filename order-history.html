@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANIMerch</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <style>
+    .box {
+      height: 100px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f1f1f1;
+      border: 1px solid #ddd;
+    }
+    .menu-icon {
+      font-size: 1.5rem;
+      margin-right: 75px;
+    }
+    .dropdown:hover .dropdown-menu {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="images/icon.png" alt="ANIMerch" class="header-item" width="70px" height="70px">
+        <h2 class="header-item">ANIMerch Inventory Management</h2>
+        <h6 class="header-item">Orders</h6>
+      </a>
+      <div class="dropdown ms-auto">
+        <button class="btn menu-icon dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+          ☰
+        </button>
+        <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+          <li><a class="dropdown-item" href="dashboard.html">Dashboard</a></li>
+          <li><a class="dropdown-item" href="#">Orders</a></li>
+          <li><a class="dropdown-item" href="products.html">Products</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <h2>Purchase Orders</h2>
+    <div class="table-responsive">
+      <table class="table table-bordered">
+        <thead class="table-light">
+          <tr>
+            <th class="p-4">Supplier</th>
+            <th class="p-4">Product Type</th>
+            <th class="p-4">Location</th>
+            <th class="p-4">Order Date</th>
+            <th class="p-4">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="p-3">Supplier A</td>
+            <td class="p-3">Plushie</td>
+            <td class="p-3">Philippines</td>
+            <td class="p-3">2024-11-01</td>
+            <td class="p-3">
+              <button class="btn btn-primary btn-sm">View</button>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-3">Supplier B</td>
+            <td class="p-3">Manga</td>
+            <td class="p-3">Philippines</td>
+            <td class="p-3">2024-11-05</td>
+            <td class="p-3">
+              <button class="btn btn-primary btn-sm">View</button>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-3">Supplier C</td>
+            <td class="p-3">Manga</td>
+            <td class="p-3">Philippines</td>
+            <td class="p-3">2024-11-05</td>
+            <td class="p-3">
+              <button class="btn btn-primary btn-sm">View</button>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-3">Supplier A</td>
+            <td class="p-3">Plushie</td>
+            <td class="p-3">Philippines</td>
+            <td class="p-3">2024-11-01</td>
+            <td class="p-3">
+              <button class="btn btn-primary btn-sm">View</button>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-3">Supplier D</td>
+            <td class="p-3">Figurine</td>
+            <td class="p-3">Philippines</td>
+            <td class="p-3">2024-11-05</td>
+            <td class="p-3">
+              <button class="btn btn-primary btn-sm">View</button>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-3">Supplier B</td>
+            <td class="p-3">Manga</td>
+            <td class="p-3">Philippines</td>
+            <td class="p-3">2024-11-05</td>
+            <td class="p-3">
+              <button class="btn btn-primary btn-sm">View</button>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-3">Supplier E</td>
+            <td class="p-3">Manga</td>
+            <td class="p-3">Philippines</td>
+            <td class="p-3">2024-11-05</td>
+            <td class="p-3">
+              <button class="btn btn-primary btn-sm">View</button>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-3">Supplier D</td>
+            <td class="p-3">Figurine</td>
+            <td class="p-3">Philippines</td>
+            <td class="p-3">2024-11-05</td>
+            <td class="p-3">
+              <button class="btn btn-primary btn-sm">View</button>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

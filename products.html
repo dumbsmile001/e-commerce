@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANIMerch</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <style>
+    .box {
+      height: 100px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f1f1f1;
+      border: 1px solid #ddd;
+    }
+    .menu-icon {
+      font-size: 1.5rem;
+      margin-right: 75px;
+    }
+    .dropdown:hover .dropdown-menu {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="images/icon.png" alt="ANIMerch" class="header-item" width="70px" height="70px">
+        <h2 class="header-item">ANIMerch Inventory Management</h2>
+        <h6 class="header-item">Products</h6>
+      </a>
+      <div class="dropdown ms-auto">
+        <button class="btn menu-icon dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+          ☰
+        </button>
+        <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+          <li><a class="dropdown-item" href="dashboard.html">Dashboard</a></li>
+          <li><a class="dropdown-item" href="order-history.html">Orders</a></li>
+          <li><a class="dropdown-item" href="#">Products</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="container mt-4">
+    <div class="row mb-3">
+        <div class="col">
+            <div class="dropdown">
+                <button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                    Select Category
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                    <li><a class="dropdown-item" href="#" onclick="loadContent('category1')">Manga</a></li>
+                    <li><a class="dropdown-item" href="#" onclick="loadContent('category2')">Figurines</a></li>
+                    <li><a class="dropdown-item" href="#" onclick="loadContent('category3')">Plushies</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="row g-4" id="contentGrid">
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+<script>
+const content = {
+    category1: [
+        { title: "Fire Force", description: "Stocks: ", imgSrc: "images/manga/manga-1.jpg" },
+        { title: "Uzaki-chan Wants to Hang Out!", description: "Stocks: ", imgSrc: "images/manga/manga-2.jpg" },
+        { title: "Mieruko-chan", description: "Stocks: ", imgSrc: "images/manga/manga-3.jpg" },
+        { title: "Dandadan", description: "Stocks: ", imgSrc: "images/manga/manga-4.jpg" },
+        { title: "My Dress Up Darling", description: "Stocks: ", imgSrc: "images/manga/manga-5.jpg" },
+        { title: "Hajimete no Gal", description: "Stocks: ", imgSrc: "images/manga/manga-6.jpg" },
+        { title: "Getsuyoubi no Tawawa", description: "Stocks: ", imgSrc: "images/manga/manga-7.jpg" },
+        { title: "Ganbare Douki-chan", description: "Stocks: ", imgSrc: "images/manga/manga-8.jpg" },
+        { title: "My Divorced Crybaby Neighbor", description: "Stocks: ", imgSrc: "images/manga/manga-9.jpg" }
+    ],
+    category2: [
+        { title: "Tohru Kobayashi", description: "Stocks: ", imgSrc: "images/figurines/figurine-1.jpg" },
+        { title: "Hatsune Miku", description: "Stocks: ", imgSrc: "images/figurines/figurine-2.jpg" },
+        { title: "Elma Joui", description: "Stocks: ", imgSrc: "images/figurines/figurine-3.jpg" },
+        { title: "Super Cool White and Blue Gunpla", description: "Stocks: ", imgSrc: "images/figurines/figurine-4.jpg" },
+        { title: "Marin Kitagawa", description: "Stocks: ", imgSrc: "images/figurines/figurine-5.jpg" },
+        { title: "Maki Oze and Tamaki Kotatsu", description: "Stocks: ", imgSrc: "images/figurines/figurine-6.jpg" },
+        { title: "Maki Zenin", description: "Stocks: ", imgSrc: "images/figurines/figurine-7.jpg" },
+        { title: "Optimus Prime", description: "Stocks: ", imgSrc: "images/figurines/figurine-8.jpg" },
+        { title: "Kugisaki Nobara", description: "Stocks: ", imgSrc: "images/figurines/figurine-9.jpg" }
+    ],
+    category3: [
+        { title: "Fumo", description: "Stocks: ", imgSrc: "images/plushies/plushie-1.jpg" },
+        { title: "Fumo", description: "Stocks: ", imgSrc: "images/plushies/plushie-2.jpg" },
+        { title: "Fumo", description: "Stocks: ", imgSrc: "images/plushies/plushie-3.jpg" },
+        { title: "Fumo", description: "Stocks: ", imgSrc: "images/plushies/plushie-4.jpg" },
+        { title: "Fumo", description: "Stocks: ", imgSrc: "images/plushies/plushie-5.jpg" },
+        { title: "Fumo", description: "Stocks: ", imgSrc: "images/plushies/plushie-6.jpg" },
+        { title: "Fumo", description: "Stocks: ", imgSrc: "images/plushies/plushie-7.jpg" },
+        { title: "Fumo", description: "Stocks: ", imgSrc: "images/plushies/plushie-8.jpg" },
+        { title: "Fumo", description: "Stocks: ", imgSrc: "images/plushies/plushie-9.jpg" }
+    ]
+};
+function generateCards(category) {
+    const grid = document.getElementById('contentGrid');
+    grid.innerHTML = '';
+
+    const items = content[category];
+    items.forEach(item => {
+        const cardHtml = `
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="${item.imgSrc}" class="card-img-top" alt="${item.title}" width="350px" height="550px">
+                    <div class="card-body" style="color: white; background-color: #e56666;">
+                        <h5 class="card-title">${item.title}</h5>
+                        <p class="card-text">${item.description}</p>
+                    </div>
+                </div>
+            </div>
+        `;
+        const cardForPlush = `
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="${item.imgSrc}" class="card-img-top" alt="${item.title}" width="350px" height="350px">
+                    <div class="card-body" style="color: white; background-color: #e56666;">
+                        <h5 class="card-title">${item.title}</h5>
+                        <p class="card-text">${item.description}</p>
+                    </div>
+                </div>
+            </div>
+        `;
+        if(category == "category1" || category == "category2"){
+          grid.innerHTML += cardHtml;
+        }
+        if(category == "category3"){
+          grid.innerHTML += cardForPlush;
+        }
+    });
+}
+function loadContent(category) {
+    generateCards(category);
+}
+window.onload = function() {
+    loadContent('category1');
+};
+</script>
+</body>
+</html>
